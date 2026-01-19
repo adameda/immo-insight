@@ -262,7 +262,7 @@ def api_departements():
         {'code': '92', 'nom': 'Hauts-de-Seine'},
         {'code': '93', 'nom': 'Seine-Saint-Denis'},
         {'code': '94', 'nom': 'Val-de-Marne'},
-        # Ajouter les autres selon vos besoins
+        # Ajouter les autres si besoins
     ]
     return jsonify(departements)
 
