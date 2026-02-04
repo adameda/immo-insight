@@ -1,4 +1,4 @@
-# 🏘️ ImmoInsight Pro - Plateforme d'Analyse Immobilière par Intelligence Artificielle
+# 🏘️ ImmoInsight Pro - Plateforme d'Analyse Immobilière par Intelligence Artificielle 
 
 Application Flask de pointe exploitant le Machine Learning pour l'analyse approfondie du marché immobilier français à partir des données **DVF 2024** (Demande de Valeurs Foncières).
 
