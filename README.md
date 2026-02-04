@@ -581,13 +581,12 @@ MIT License - Libre d'utilisation et modification
 
 ## 👨‍💻 Auteurs
 
-**Adam Halladja** - **Ilias Mouafi** - **Ilias El Abboubi** - Projet d'analyse immobilière IA (CY TECH - ING3 DS - 2026)
+**Adam Halladja** - **Ilias Mouafi** - **Ilias El Abboubi** 
+Projet d'analyse immobilière IA *(CY TECH - ING3 DS - 2026)*
 
 ---
 
 ## 🙏 Remerciements
 
+- **Enseignant** : KOSSI AMETEPE Folly
 - **data.gouv.fr** : Mise à disposition des données DVF
-- **Scikit-learn** : Bibliothèque ML de référence
-- **Flask** : Framework web simple et efficace
-- **Enseignant** : **KOSSI AMETEPE Folly**
