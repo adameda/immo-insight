@@ -581,7 +581,7 @@ MIT License - Libre d'utilisation et modification
 
 ## 👨‍💻 Auteurs
 
-**Adam Halladja** - **Ilias Mouafi** - **Ilias El Abboubi** 
+**Adam Halladja** - **Ilias Mouafi** - **Ilias El Abboubi**  
 Projet d'analyse immobilière IA *(CY TECH - ING3 DS - 2026)*
 
 ---
